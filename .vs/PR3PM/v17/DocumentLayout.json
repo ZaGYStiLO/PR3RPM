@@ -1,0 +1,98 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ivans\\source\\repos\\PR3PM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB062E0-CECE-483F-82C9-DECEE1187CA9}|PR3PM\\PR3PM.csproj|c:\\users\\ivans\\source\\repos\\pr3pm\\pr3pm\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB062E0-CECE-483F-82C9-DECEE1187CA9}|PR3PM\\PR3PM.csproj|solutionrelative:pr3pm\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB062E0-CECE-483F-82C9-DECEE1187CA9}|PR3PM\\PR3PM.csproj|C:\\Users\\ivans\\source\\repos\\PR3PM\\pr3pm\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5AB062E0-CECE-483F-82C9-DECEE1187CA9}|PR3PM\\PR3PM.csproj|solutionrelative:pr3pm\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB062E0-CECE-483F-82C9-DECEE1187CA9}|PR3PM\\PR3PM.csproj|C:\\Users\\ivans\\source\\repos\\PR3PM\\pr3pm\\gost.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5AB062E0-CECE-483F-82C9-DECEE1187CA9}|PR3PM\\PR3PM.csproj|solutionrelative:pr3pm\\gost.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB062E0-CECE-483F-82C9-DECEE1187CA9}|PR3PM\\PR3PM.csproj|C:\\Users\\ivans\\source\\repos\\PR3PM\\pr3pm\\auth.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB062E0-CECE-483F-82C9-DECEE1187CA9}|PR3PM\\PR3PM.csproj|solutionrelative:pr3pm\\auth.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB062E0-CECE-483F-82C9-DECEE1187CA9}|PR3PM\\PR3PM.csproj|C:\\Users\\ivans\\source\\repos\\PR3PM\\pr3pm\\auth.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5AB062E0-CECE-483F-82C9-DECEE1187CA9}|PR3PM\\PR3PM.csproj|solutionrelative:pr3pm\\auth.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "auth.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ivans\\source\\repos\\PR3PM\\PR3PM\\auth.xaml.cs",
+              "RelativeDocumentMoniker": "PR3PM\\auth.xaml.cs",
+              "ToolTip": "C:\\Users\\ivans\\source\\repos\\PR3PM\\PR3PM\\auth.xaml.cs",
+              "RelativeToolTip": "PR3PM\\auth.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAjwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:04:55.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "auth.xaml",
+              "DocumentMoniker": "C:\\Users\\ivans\\source\\repos\\PR3PM\\PR3PM\\auth.xaml",
+              "RelativeDocumentMoniker": "PR3PM\\auth.xaml",
+              "ToolTip": "C:\\Users\\ivans\\source\\repos\\PR3PM\\PR3PM\\auth.xaml",
+              "RelativeToolTip": "PR3PM\\auth.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-16T12:51:33.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Gost.xaml",
+              "DocumentMoniker": "C:\\Users\\ivans\\source\\repos\\PR3PM\\PR3PM\\Gost.xaml",
+              "RelativeDocumentMoniker": "PR3PM\\Gost.xaml",
+              "ToolTip": "C:\\Users\\ivans\\source\\repos\\PR3PM\\PR3PM\\Gost.xaml",
+              "RelativeToolTip": "PR3PM\\Gost.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-16T12:44:57.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ivans\\source\\repos\\PR3PM\\PR3PM\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PR3PM\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ivans\\source\\repos\\PR3PM\\PR3PM\\MainWindow.xaml",
+              "RelativeToolTip": "PR3PM\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-16T11:57:23.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ivans\\source\\repos\\PR3PM\\PR3PM\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PR3PM\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ivans\\source\\repos\\PR3PM\\PR3PM\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PR3PM\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwCkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:57:21.28Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
